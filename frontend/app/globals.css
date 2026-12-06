@@ -44,3 +44,17 @@ meter{width:100%;height:1.25rem;margin:.7rem 0 .35rem}
 .mitigations li::marker{color:var(--blue);font-family:ui-monospace,Consolas,monospace}
 .footer{padding-block:1.5rem;color:var(--muted);font-size:.85rem}
 @media(max-width:700px){.dashboard{grid-template-columns:1fr}.container{width:calc(100% - 2rem)}}
+
+[hidden] { display: none !important; }
+.mode-switch { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+.mode-switch button { padding: .55rem .85rem; border: 1px solid var(--line); border-radius: .35rem; background: var(--panel); color: inherit; cursor: pointer; }
+.mode-switch button[aria-pressed="true"] { background: #203b61; border-color: var(--blue); }
+.control { margin-top: .7rem; padding: .6rem 0; border-top: 1px solid var(--line); }
+.control legend { padding-right: .65rem; }
+.control .case-label { margin-bottom: .55rem; font-size: .86rem; }
+.assessment-input { min-width: 0; width: 100%; padding: .5rem .65rem; color: inherit; border: 1px solid #526785; border-radius: .35rem; background: #101a29; font: inherit; }
+textarea.assessment-input { resize: vertical; }
+.workspace-actions { display: flex; flex-wrap: wrap; gap: .5rem; }
+.workspace-actions .reset { margin: 0; }
+.reset:disabled { opacity: .65; cursor: not-allowed; }
+.save-status:not(:empty) { margin-top: .6rem; }

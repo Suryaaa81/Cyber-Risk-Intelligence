@@ -1,10 +1,12 @@
 "use client";
 
 import { useState } from "react";
+import AssessmentWorkspace from "./assessment";
 import { ArrowUpRight, ClipboardCheck, FileText, RotateCcw, ShieldCheck } from "lucide-react";
 import { cases, checks, scoreExposures } from "../exposure";
 
 export default function Dashboard() {
+  const [mode, setMode] = useState<"demo" | "assessment">("demo");
   const [caseIndex, setCaseIndex] = useState(0);
   const selected = cases[caseIndex];
   const [exposures, setExposures] = useState<number[]>([...cases[0].exposures]);
@@ -27,11 +29,16 @@ export default function Dashboard() {
       </header>
       <main className="container">
         <div className="intro">
-          <p className="label">Defensive training demo</p>
+          <p className="label">Defensive control assessment</p>
           <h1>Exposure review</h1>
-          <p>Choose a fictional team, inspect the factors behind its score, and see which controls to address first.</p>
+          <p>Review a fictional case or assess your own controls, record evidence, and prioritize mitigations.</p>
         </div>
-        <div className="dashboard">
+        <div className="mode-switch" role="group" aria-label="Review mode">
+          <button type="button" aria-pressed={mode === "demo"} onClick={() => setMode("demo")}>Sample cases</button>
+          <button type="button" aria-pressed={mode === "assessment"} onClick={() => setMode("assessment")}>Custom assessment</button>
+        </div>
+        <div hidden={mode !== "assessment"}><AssessmentWorkspace /></div>
+        <div className="dashboard" hidden={mode !== "demo"}>
           <section className="panel" aria-labelledby="case-title">
             <h2 id="case-title"><FileText aria-hidden="true" /> Case review</h2>
             <label className="case-label">Sample case
@@ -74,7 +81,7 @@ export default function Dashboard() {
           </div>
         </div>
       </main>
-      <footer className="container footer">Fictional cases · Runs in your browser</footer>
+      <footer className="container footer">Runs in your browser</footer>
     </>
   );
 }

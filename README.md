@@ -1,8 +1,17 @@
 # Cyber Risk Intelligence
 
-A defensive exposure-review demo built with Next.js and TypeScript. Choose one of three fictional teams, review its exposure factors, and see the effect of adding or closing a control gap. The dashboard ranks mitigation actions by their contribution to the score.
+A defensive exposure-review workspace built with Next.js and TypeScript. Choose one of three fictional teams, review its exposure factors, and see the effect of adding or closing a control gap. The dashboard ranks mitigation actions by their contribution to the score.
 
-The demo runs in the browser. It uses fixed case data and requires no backend, account, API key, or personal information.
+[Open the live workspace](https://cyber-risk-exposure-review.vercel.app/)
+
+## Complete an assessment
+
+1. Select **Custom assessment** and name your review.
+2. Mark each control as unreviewed, in place, or a gap. Record evidence or notes for each control.
+3. Review the known exposure score and prioritized mitigation list.
+4. Save one draft in your browser and use **Restore draft** to resume later. Download a text report to keep or share a copy.
+
+The workspace runs in the browser and requires no backend, account, or API key. A partial assessment’s score is provisional because unreviewed controls are excluded.
 
 ## Scoring
 

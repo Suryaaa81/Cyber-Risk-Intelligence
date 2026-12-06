@@ -58,3 +58,10 @@ textarea.assessment-input { resize: vertical; }
 .workspace-actions .reset { margin: 0; }
 .reset:disabled { opacity: .65; cursor: not-allowed; }
 .save-status:not(:empty) { margin-top: .6rem; }
+
+.mode-switch a { padding: .55rem .85rem; border: 1px solid var(--line); border-radius: .35rem; text-decoration: none; }
+.mode-switch a:hover { background: #20314b; }
+.intake-fields { display: grid; gap: .85rem; }
+.intake-file { width: 100%; height: auto; margin: 0; }
+.intake-error { color: #ffadb1; margin-top: .8rem; }
+.screening-findings { margin-top: 1rem; }

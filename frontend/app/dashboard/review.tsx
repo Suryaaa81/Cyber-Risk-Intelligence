@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import AssessmentWorkspace from "./assessment";
 import { ArrowUpRight, ClipboardCheck, FileText, RotateCcw, ShieldCheck } from "lucide-react";
 import { cases, checks, scoreExposures } from "../exposure";
@@ -36,6 +37,7 @@ export default function Review({ initialMode = "demo" }: { initialMode?: "demo" 
         <div className="mode-switch" role="group" aria-label="Review mode">
           <button type="button" aria-pressed={mode === "demo"} onClick={() => setMode("demo")}>Sample cases</button>
           <button type="button" aria-pressed={mode === "assessment"} onClick={() => setMode("assessment")}>Custom assessment</button>
+          <Link href="/screen">Screen content <ArrowUpRight aria-hidden="true" /></Link>
         </div>
         <div hidden={mode !== "assessment"}><AssessmentWorkspace /></div>
         <div className="dashboard" hidden={mode !== "demo"}>

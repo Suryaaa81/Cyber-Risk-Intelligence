@@ -2,7 +2,7 @@
 
 A defensive exposure-review workspace built with Next.js and TypeScript. Choose one of three fictional teams, review its exposure factors, and see the effect of adding or closing a control gap. The dashboard ranks mitigation actions by their contribution to the score.
 
-[Open the live workspace](https://cyber-risk-exposure-review.vercel.app/)
+[Open a custom assessment](https://cyber-risk-exposure-review.vercel.app/assessment)
 
 ## Complete an assessment
 
@@ -29,4 +29,4 @@ Open http://localhost:3000. Run `npm run lint` and `npm run build` from `fronten
 
 ## Deploy
 
-Set the project root to `frontend` and use the Next.js preset. Both `/` and `/dashboard` open the same exposure review. The public demo does not use the legacy Python backend retained in this repository.
+Set the project root to `frontend` and use the Next.js preset. The `/` and `/dashboard` routes open the sample cases, and `/assessment` opens the custom form directly. The public demo does not use the legacy Python backend retained in this repository.
